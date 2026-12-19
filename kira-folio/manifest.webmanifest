@@ -1,0 +1,21 @@
+{
+  "name": "Folio-Studio — Portfolio & Lebenslauf",
+  "short_name": "Folio-Studio",
+  "description": "Portfolio- und Lebenslauf-Generator mit 1-Klick-Stilen, Dokumenten-Upload und PDF-Export.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F5F2EB",
+  "theme_color": "#F5F2EB",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
